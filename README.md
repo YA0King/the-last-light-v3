@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/c/best-point-and-click-game-20261206-2000/)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/YA0King/the-last-light-v3/rank.svg)](https://make.fun/c/best-point-and-click-game-20261206-2000/)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/YA0King/the-last-light-v3/reward.svg)](https://make.fun/c/best-point-and-click-game-20261206-2000/)
+
 # The Last Light: The Saboteur's Night
 
 A complete, original point-and-click adventure game. You are Bram, keeper
